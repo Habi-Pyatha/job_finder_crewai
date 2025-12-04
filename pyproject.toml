@@ -1,0 +1,24 @@
+[project]
+name = "gemini_tools"
+version = "0.1.0"
+description = "gemini_tools using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[google-genai,tools]==1.6.1",
+]
+
+[project.scripts]
+gemini_tools = "gemini_tools.main:run"
+run_crew = "gemini_tools.main:run"
+train = "gemini_tools.main:train"
+replay = "gemini_tools.main:replay"
+test = "gemini_tools.main:test"
+run_with_trigger = "gemini_tools.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

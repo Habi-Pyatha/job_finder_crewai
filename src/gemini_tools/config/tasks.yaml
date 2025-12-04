@@ -1,0 +1,28 @@
+skill_interpreter_task:
+  description: >
+    Analyze the provided {skills} and expand any synonyms or related terms to ensure
+    comprehensive understanding.
+  expected_output: >
+    A detailed list of {skills} including expanded synonyms and related terms.
+  agent: skill_interpreter
+
+job_retriever_task:
+  description: >
+    Retrieve job listings from various sources that require the specified {skills}.
+  expected_output: >
+    A compiled list of job listings that match the {skills}.
+  agent: job_retriever
+
+job_matcher_task:
+  description: >
+    Match the provided {skills} with the requirements of the retrieved job listings.
+  expected_output: >
+    A list of job listings that align with the {skills}, along with a match score.
+  agent: job_matcher
+
+cv_builder_task:
+  description: >
+    Create a tailored CV that highlights the {skills} for the matched job listings.
+  expected_output: >
+    A professional CV formatted to showcase the {skills} relevant to the matched jobs.
+  agent: cv_builder
